@@ -136,7 +136,7 @@ curl -X POST http://localhost:3000/api/estimate \
 - **Health Endpoint:** https://cloud-wise-hackathon-three.vercel.app/health
 - **Public GitHub Repository:** https://github.com/dhruvgupta555/CloudWise-Hackathon
 - **Architecture Diagram (PNG):** https://github.com/dhruvgupta555/CloudWise-Hackathon/blob/main/docs/architecture.png
-- **Demo Video (2–3 min):** `<add unlisted YouTube or Google Drive link>`
+- **Demo Video (2–3 min):** https://drive.google.com/file/d/1mxf6gYrMZuZc2ZAyBFJVheelkoDYHwSD/view?usp=sharing
 
 ### Test Login for Evaluators
 - **URL:** `/login`
@@ -150,4 +150,4 @@ curl -X POST http://localhost:3000/api/estimate \
 ## 8. Declaration
 This submission for **Problem 2 — CloudWise** (`25VA302`) is my own individual work completed for the Cloud Hackathon 2026 by **Dhruv Gupta (`2500320100455`, CSE 1)**, and I can explain every file and design decision during the viva.
 
-- **AI tools used and what for:** Google Antigravity AI assistant — used for scaffolding the Next.js codebase, implementing the ABES Cloud pricing/elasticity simulation engine, building interactive Recharts visualizations, creating the SVG/PNG architecture diagram, and drafting the README documentation. All requirements, formulas, and code were reviewed and verified.
+- **AI tools used and what for:** Google Antigravity AI assistant — used for scaffolding the Next.js codebase, implementing the ABES Cloud pricing/elasticity simulation engine, building interactive Recharts visualizations, creating the SVG/PNG architecture diagram, drafting the README documentation, and assembling/narrating the demo video walkthrough from live app captures. All requirements, formulas, and code were reviewed and verified.
