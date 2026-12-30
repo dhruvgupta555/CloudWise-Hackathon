@@ -42,7 +42,7 @@ export function parseWorkloadDeterministically(text: string): WorkloadInput {
   }
 
   const needsOsControl =
-    /(?:os[\s-]*level|root access|kernel|custom os|docker host|bare metal|linux vm|windows server|legacy|gpu driver)/.test(
+    /(?:os[\s-]*(?:level|control|access)|full\s*os|root access|kernel|custom os|docker host|bare metal|linux vm|windows server|legacy|gpu driver)/.test(
       lower,
     );
   const dataMustStayOnCampus =
