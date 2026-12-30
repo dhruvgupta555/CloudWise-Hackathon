@@ -132,8 +132,8 @@ curl -X POST http://localhost:3000/api/estimate \
 ---
 
 ## 7. Important Links
-- **Live Demo (Frontend):** `https://<your-vercel-project>.vercel.app` *(update after connecting repo on Vercel)*
-- **Health Endpoint:** `https://<your-vercel-project>.vercel.app/health`
+- **Live Demo (Frontend):** https://cloud-wise-hackathon-three.vercel.app
+- **Health Endpoint:** https://cloud-wise-hackathon-three.vercel.app/health
 - **Public GitHub Repository:** https://github.com/dhruvgupta555/CloudWise-Hackathon
 - **Architecture Diagram (PNG):** https://github.com/dhruvgupta555/CloudWise-Hackathon/blob/main/docs/architecture.png
 - **Demo Video (2–3 min):** `<add unlisted YouTube or Google Drive link>`
